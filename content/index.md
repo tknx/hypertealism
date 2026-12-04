@@ -2,7 +2,7 @@
 title: "Fencing Cords are poorly made... why?"
 craft_render: 2
 date: 2026-12-04T21:19:36.189Z
-lastmod: 2026-12-04T21:55:29.949Z
+lastmod: 2026-12-04T22:19:07.340Z
 craft_published: 2026-12-04T21:40:08.631+00:00
 ---
 
@@ -23,4 +23,4 @@ For $70 a cord, here is what we should actually expect:
 
 This is a wire built to outlast the fencer.
 
-P.S. Everything written here applies to mask cords too.
+*P.S. Everything written here applies to mask cords too.*
