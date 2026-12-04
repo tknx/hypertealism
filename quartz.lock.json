@@ -166,7 +166,7 @@
     "obsidian-flavored-markdown": {
       "source": "github:quartz-community/obsidian-flavored-markdown",
       "resolved": "https://github.com/quartz-community/obsidian-flavored-markdown.git",
-      "commit": "7f61d4bcf7537d056528f6cecaf5c35b39f74fe8",
+      "commit": "44c64367f93bbdfc0dbbba622350903501a99232",
       "installedAt": "2026-05-27T18:30:09.459Z"
     },
     "obsidian-plugin-excalidraw": {
