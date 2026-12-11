@@ -2,7 +2,7 @@
 title: "Fencing Cords are poorly made... why?"
 craft_render: 2
 date: 2026-12-04T21:19:36.189Z
-lastmod: 2026-12-04T22:46:54.502Z
+lastmod: 2026-12-11T07:46:23.466Z
 craft_published: 2026-12-04T21:40:08.631+00:00
 ---
 
